@@ -1,5 +1,9 @@
 # safe-text-to-sql
 
+[![CI](https://github.com/0xHooman/safe-text-to-sql/actions/workflows/ci.yml/badge.svg)](https://github.com/0xHooman/safe-text-to-sql/actions/workflows/ci.yml)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 Let an LLM answer plain-English questions over a **multi-tenant Postgres database** without letting it write data, read another tenant's rows, or present a wrong number as fact.
 
 It was extracted from a production CRM assistant. That assistant could see only 8 of its 74 tables, so it kept guessing. After switching to this approach it could see every table, safely.
