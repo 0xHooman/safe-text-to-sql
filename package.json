@@ -1,0 +1,21 @@
+{
+  "name": "safe-text-to-sql",
+  "version": "1.0.0",
+  "description": "Let an LLM answer questions over a multi-tenant Postgres database: read-only, tenant-locked by CTE shadowing, secret columns nulled, answers independently reviewed.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.test.json && node --test \".test-dist/test/*.test.js\""
+  },
+  "keywords": ["text-to-sql", "llm", "postgres", "multi-tenant", "ai-agent", "security"],
+  "license": "MIT",
+  "peerDependencies": {
+    "pg": ">=8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
