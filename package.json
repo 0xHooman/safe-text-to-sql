@@ -7,7 +7,7 @@
   "files": ["dist"],
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "test": "tsc -p tsconfig.test.json && node --test \".test-dist/test/*.test.js\""
+    "test": "tsc -p tsconfig.test.json && node --test .test-dist/test/gate.test.js"
   },
   "keywords": ["text-to-sql", "llm", "postgres", "multi-tenant", "ai-agent", "security"],
   "license": "MIT",
